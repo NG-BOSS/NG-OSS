@@ -21,22 +21,23 @@ relocating a merged capability later.
 
 ## Standards
 
-- Behaviour is expressed through TM Forum Open APIs. The identifier for each
-  capability is declared in the scope table.
-- **Do not copy TM Forum specification content, schemas or example payloads
-  into this repository.** They remain upstream under their own licence. Link
-  to them. If upstream material must be vendored for a technical reason, raise
-  it as an issue first so the licence position is settled before the commit
-  lands, not after.
-- Where an implementation deviates from an upstream specification, the
+- Behaviour is defined by this organisation's own specification
+  ([`NG-BOSS/specification`](https://github.com/NG-BOSS/specification)). The
+  capability a change implements is declared in the scope table.
+- **Do not reference any legacy industry-forum asset in this repository —
+  including API identifiers, schemas, example payloads or conformance kits.**
+  The exclusion list is enforced by the validator in
+  [`NG-BOSS/specification`](https://github.com/NG-BOSS/specification); a
+  contribution containing a prohibited reference is rejected.
+- Where an implementation deviates from the organisation's specification, the
   deviation must be stated explicitly in the change description and be
-  traceable to a specific upstream field.
+  traceable to a specific field of that specification.
 
 ## Change process
 
 1. Open an issue describing the capability or change. A proposal for a new
-   capability in scope should state the TM Forum Open API identifier it maps
-   to.
+   capability in scope should state the capability in the scope table it
+   implements.
 2. Branch from `main`, one capability per pull request.
 3. Open a pull request. Describe what changed and how it is evidenced.
 4. A pull request that changes the declared scope table must state the reason
