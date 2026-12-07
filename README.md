@@ -1,6 +1,6 @@
 # NG-BOSS: OSS
 
-> The operational plane of the NextGen BSS&OSS organisation.
+> The operational plane of the NextGen BSS&OSS organizing framework.
 
 Service, resource and assurance capabilities for telecom operators, aligned to TM Forum Open APIs.
 
