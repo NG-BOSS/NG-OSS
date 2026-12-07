@@ -1,4 +1,4 @@
-# NG-BOSS/oss
+# NG-BOSS: OSS
 
 > The operational plane of the NextGen BSS&OSS organisation.
 
