@@ -1,4 +1,4 @@
-# NG-OSS — New Generation Operations Support
+# New Generation Operations Support Systems (NewGen OSS / NG-OSS)  
 
 > Researching and defining the next generation of telecommunications service, network and infrastructure operating software.
 
